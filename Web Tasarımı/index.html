@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Karadeniz Teknik Üniversitesi | KTÜ</title>
+  <meta name="description" content="Karadeniz Teknik Üniversitesi ana sayfası: haberler, duyurular, fakülteler ve Sayılarla KTÜ.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" href="img/amblem.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- ===== HEADER (tüm sayfalarda aynı) ===== -->
+  <header class="site-header site-header--seffaf" id="site-header">
+    <div class="container header-ic">
+      <a href="index.html" class="logo" aria-label="KTÜ ana sayfa">
+        <img src="img/logo-ktu-beyaz.svg" alt="Karadeniz Teknik Üniversitesi" width="102" height="48">
+      </a>
+
+      <button class="menu-buton" id="menu-buton" aria-label="Menüyü aç" aria-expanded="false" aria-controls="ana-menu">
+        <span></span>
+      </button>
+
+      <nav class="ana-menu" id="ana-menu" aria-label="Ana menü">
+        <ul>
+          <li class="acilir">
+            <button class="alt-tetik" aria-expanded="false">Kurumsal</button>
+            <ul class="alt-menu">
+              <li><a href="tarihce.html">Tarihçe</a></li>
+              <li><a href="index.html#sayilar">Sayılarla KTÜ</a></li>
+              <li><a href="index.html#fakulteler">Fakülteler ve birimler</a></li>
+            </ul>
+          </li>
+          <li class="acilir">
+            <button class="alt-tetik" aria-expanded="false">Akademik</button>
+            <ul class="alt-menu">
+              <li><a href="programlar.html">Programını Bul</a></li>
+              <li><a href="index.html#fakulteler">Fakülteler</a></li>
+            </ul>
+          </li>
+          <li><a href="index.html#haberler">Haberler</a></li>
+          <li><a href="index.html#duyurular">Duyurular</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+          <li><a href="programlar.html" class="menu-cta">Aday Öğrenci</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== HERO VIDEO (zorunlu bölüm) =====
+         autoplay + muted + loop + playsinline: videonun her tarayıcıda
+         sessiz ve döngüde otomatik oynaması için dördü de gerekli. -->
+    <section class="hero" aria-label="KTÜ tanıtım videosu">
+      <video class="hero__video" id="hero-video" autoplay muted loop playsinline preload="auto" poster="img/hero-poster.jpg">
+        <source src="video/ktu-tanitim.mp4" type="video/mp4">
+      </video>
+      <div class="hero__katman"></div>
+
+      <div class="hero__icerik">
+        <span class="hero__ust">1955'ten beri · Trabzon</span>
+        <h1>Bilimin <em>Karadeniz'deki</em> ışığı</h1>
+        <p class="hero__alt">Dağdan denize uzanan kampüsünde 32 binden fazla öğrencisi, 265 aktif programıyla Karadeniz Teknik Üniversitesi.</p>
+        <div class="hero__butonlar">
+          <a href="programlar.html" class="btn btn--beyaz">Programını Bul</a>
+          <a href="tarihce.html" class="btn btn--cizgi">KTÜ'yü Tanı</a>
+        </div>
+      </div>
+
+      <button class="video-kontrol" id="video-kontrol" aria-pressed="false">❚❚ Videoyu durdur</button>
+      <a href="#hizli-erisim" class="kaydir-ipucu" aria-label="Aşağı kaydır"></a>
+    </section>
+
+    <!-- ===== 1. Seçmeli bölüm: HIZLI ERİŞİM ===== -->
+    <section class="hizli-erisim" id="hizli-erisim" aria-labelledby="hizli-baslik">
+      <div class="container">
+        <h2 id="hizli-baslik" class="sr-only">Hızlı erişim</h2>
+        <div class="hizli-grid">
+          <a href="programlar.html" class="hizli-kart">
+            <span class="hizli-kart__no">01</span>
+            <strong>Programını Bul</strong>
+            <span>Lisans ve önlisans programlarını ara</span>
+          </a>
+          <a href="index.html#fakulteler" class="hizli-kart">
+            <span class="hizli-kart__no">02</span>
+            <strong>Fakülteler</strong>
+            <span>12 fakülte, 7 enstitü, 8 MYO</span>
+          </a>
+          <a href="index.html#duyurular" class="hizli-kart">
+            <span class="hizli-kart__no">03</span>
+            <strong>Duyurular</strong>
+            <span>Başvuru ve ilan takvimi</span>
+          </a>
+          <a href="index.html#haberler" class="hizli-kart">
+            <span class="hizli-kart__no">04</span>
+            <strong>Haberler</strong>
+            <span>Kampüsten son gelişmeler</span>
+          </a>
+          <a href="tarihce.html" class="hizli-kart">
+            <span class="hizli-kart__no">05</span>
+            <strong>Tarihçe</strong>
+            <span>1955'ten bugüne KTÜ</span>
+          </a>
+          <a href="iletisim.html" class="hizli-kart">
+            <span class="hizli-kart__no">06</span>
+            <strong>İletişim</strong>
+            <span>Adres, telefon ve form</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 2. Seçmeli bölüm: HABERLER ===== -->
+    <section class="bolum" id="haberler" aria-labelledby="haber-baslik">
+      <div class="container">
+        <div class="bolum-baslik belir">
+          <div>
+            <span class="etiket">Kampüsten</span>
+            <h2 id="haber-baslik">Haberler</h2>
+          </div>
+          <a href="https://www.ktu.edu.tr/" class="ok-link" target="_blank" rel="noopener">Tüm haberler</a>
+        </div>
+
+        <div class="haber-grid">
+          <article class="haber-kart haber-kart--buyuk belir">
+            <img src="img/kampus-genel.jpg" alt="KTÜ Kanuni Yerleşkesi'nin havadan görünümü" loading="lazy">
+            <div class="haber-kart__govde">
+              <time datetime="2026-10-12">12 Ekim 2026</time>
+              <h3>Maden Mühendisliği, ScholarGPS 2026'da Türkiye birincisi</h3>
+              <p>KTÜ Maden Mühendisliği Bölümü, ScholarGPS 2026 verilerine göre Türkiye'de 1., dünyada 14. sırada yer aldı.</p>
+            </div>
+          </article>
+
+          <div class="haber-liste">
+            <article class="haber-kart belir">
+              <img src="img/kampus-yerleske.jpg" alt="Kampüs binaları ve yollar" loading="lazy">
+              <div class="haber-kart__govde">
+                <time datetime="2026-10-21">21 Ekim 2026</time>
+                <h3>9. Uluslararası Siyaset Bilimi ve Uluslararası İlişkiler Kongresi KTÜ'de</h3>
+              </div>
+            </article>
+            <article class="haber-kart belir">
+              <img src="img/kampus-sonbahar.jpg" alt="Sonbaharda kampüs" loading="lazy">
+              <div class="haber-kart__govde">
+                <time datetime="2026-10-20">20 Ekim 2026</time>
+                <h3>Fen Fakültesi'nde 96 kişilik iki bilgisayar laboratuvarı açıldı</h3>
+              </div>
+            </article>
+            <article class="haber-kart belir">
+              <img src="img/kampus-amfi.jpg" alt="Kampüsteki açık hava amfisi" loading="lazy">
+              <div class="haber-kart__govde">
+                <time datetime="2026-10-15">15 Ekim 2026</time>
+                <h3>10. UZAL-CBS Sempozyumu düzenlendi</h3>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 3. Seçmeli bölüm: SAYILARLA KTÜ ===== -->
+    <section class="bolum bolum--lacivert yay yay--sag" id="sayilar" aria-labelledby="sayi-baslik">
+      <div class="container">
+        <div class="bolum-baslik belir">
+          <div>
+            <span class="etiket">Rakamlarla</span>
+            <h2 id="sayi-baslik">Sayılarla KTÜ</h2>
+            <p>Yetmiş yılı aşan birikim, Karadeniz'in en köklü üniversitesinde.</p>
+          </div>
+        </div>
+
+        <!-- data-hedef: JS'in sayacı kaça kadar sayacağını belirtir -->
+        <div class="sayilar-grid belir">
+          <div class="sayi"><span class="sayi__deger" data-hedef="32095">32.095</span><span class="sayi__ad">Öğrenci</span></div>
+          <div class="sayi"><span class="sayi__deger" data-hedef="267035">267.035</span><span class="sayi__ad">Mezun</span></div>
+          <div class="sayi"><span class="sayi__deger" data-hedef="265">265</span><span class="sayi__ad">Aktif program</span></div>
+          <div class="sayi"><span class="sayi__deger" data-hedef="2174">2.174</span><span class="sayi__ad">Akademik personel</span></div>
+          <div class="sayi"><span class="sayi__deger" data-hedef="3435">3.435</span><span class="sayi__ad">İdari personel</span></div>
+          <div class="sayi"><span class="sayi__deger" data-hedef="29">29</span><span class="sayi__ad">Akredite birim</span></div>
+        </div>
+        <p class="kaynak-not">Kaynak: ktu.edu.tr, Kasım 2026.</p>
+      </div>
+    </section>
+
+    <!-- ===== 4. Seçmeli bölüm: DUYURULAR ===== -->
+    <section class="bolum bolum--krem yay" id="duyurular" aria-labelledby="duyuru-baslik">
+      <div class="container duyuru-yerlesim">
+        <div class="belir">
+          <span class="etiket">Takvim</span>
+          <h2 id="duyuru-baslik">Duyurular</h2>
+          <p>Başvurular, ilanlar ve öğrenci işlemleriyle ilgili güncel duyurular.</p>
+          <a href="https://www.ktu.edu.tr/" class="ok-link" target="_blank" rel="noopener">Tüm duyurular</a>
+        </div>
+
+        <ul class="duyuru-liste belir">
+          <li>
+            <div class="tarih-kutu"><strong>28</strong><span>Eki</span></div>
+            <div>
+              <h3>4/B Sözleşmeli Personel Alımı yedek aday duyurusu</h3>
+              <p>Personel Daire Başkanlığı</p>
+            </div>
+          </li>
+          <li>
+            <div class="tarih-kutu"><strong>26</strong><span>Eki</span></div>
+            <div>
+              <h3>Siber Vatan Programı 2027 başvuruları başladı</h3>
+              <p>Öğrenci duyurusu</p>
+            </div>
+          </li>
+          <li>
+            <div class="tarih-kutu"><strong>26</strong><span>Eki</span></div>
+            <div>
+              <h3>Dijital Üniversite Platformu başvuruları</h3>
+              <p>Öğrenci duyurusu</p>
+            </div>
+          </li>
+          <li>
+            <div class="tarih-kutu"><strong>16</strong><span>Eki</span></div>
+            <div>
+              <h3>Erasmus+ KA131 kısa dönem doktora staj hareketliliği başvuruları</h3>
+              <p>Uluslararası İlişkiler Ofisi</p>
+            </div>
+          </li>
+          <li>
+            <div class="tarih-kutu"><strong>14</strong><span>Eki</span></div>
+            <div>
+              <h3>265. Dönem konut dağıtım ilanı</h3>
+              <p>İdari ve Mali İşler Daire Başkanlığı</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== 5. Seçmeli bölüm: FAKÜLTELER VİTRİNİ ===== -->
+    <section class="bolum" id="fakulteler" aria-labelledby="fakulte-baslik">
+      <div class="container">
+        <div class="bolum-baslik belir">
+          <div>
+            <span class="etiket">Akademik birimler</span>
+            <h2 id="fakulte-baslik">Fakülteler</h2>
+            <p>Mühendislikten sağlık bilimlerine, deniz bilimlerinden sosyal bilimlere 12 fakülte.</p>
+          </div>
+          <a href="programlar.html" class="ok-link">Programları incele</a>
+        </div>
+
+        <ul class="fakulte-grid">
+          <li><a href="programlar.html?fakulte=dis" class="fakulte-kart belir"><h3>Diş Hekimliği</h3><span>Fakültesi</span></a></li>
+          <li><a href="programlar.html?fakulte=eczacilik" class="fakulte-kart belir"><h3>Eczacılık</h3><span>Fakültesi</span></a></li>
+          <li><a href="programlar.html?fakulte=edebiyat" class="fakulte-kart belir"><h3>Edebiyat</h3><span>Fakültesi</span></a></li>
+          <li><a href="programlar.html?fakulte=fen" class="fakulte-kart belir"><h3>Fen</h3><span>Fakültesi</span></a></li>
+          <li><a href="programlar.html?fakulte=iibf" class="fakulte-kart belir"><h3>İktisadi ve İdari Bilimler</h3><span>Fakültesi</span></a></li>
+          <li><a href="programlar.html?fakulte=mimarlik" class="fakulte-kart belir"><h3>Mimarlık</h3><span>Fakültesi</span></a></li>
+          <li><a href="programlar.html?fakulte=muhendislik" class="fakulte-kart belir"><h3>Mühendislik</h3><span>Fakültesi</span></a></li>
+          <li><a href="programlar.html?fakulte=of" class="fakulte-kart belir"><h3>Of Teknoloji</h3><span>Fakültesi</span></a></li>
+          <li><a href="programlar.html?fakulte=orman" class="fakulte-kart belir"><h3>Orman</h3><span>Fakültesi</span></a></li>
+          <li><a href="programlar.html?fakulte=saglik" class="fakulte-kart belir"><h3>Sağlık Bilimleri</h3><span>Fakültesi</span></a></li>
+          <li><a href="programlar.html?fakulte=surmene" class="fakulte-kart belir"><h3>Sürmene Deniz Bilimleri</h3><span>Fakültesi</span></a></li>
+          <li><a href="programlar.html?fakulte=tip" class="fakulte-kart belir"><h3>Tıp</h3><span>Fakültesi</span></a></li>
+        </ul>
+
+        <ul class="birim-ozet belir">
+          <li class="birim--enstitu"><strong>7</strong> Enstitü</li>
+          <li class="birim--myo"><strong>8</strong> Meslek Yüksekokulu</li>
+          <li class="birim--myo"><strong>1</strong> Yabancı Diller Yüksekokulu</li>
+          <li class="birim--myo"><strong>5</strong> Rektörlüğe bağlı bölüm</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== 6. Seçmeli bölüm: ADAY ÖĞRENCİ BANDI ===== -->
+    <section class="aday-bant" aria-labelledby="aday-baslik">
+      <div class="container belir">
+        <span class="etiket">Aday öğrenciler</span>
+        <h2 id="aday-baslik">Geleceğini Karadeniz'de kur</h2>
+        <p>Sana uygun programı fakülteye ve türe göre filtreleyerek birkaç saniyede bul.</p>
+        <a href="programlar.html" class="btn btn--beyaz">Programını Bul</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER (tüm sayfalarda aynı) ===== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="logo" aria-label="KTÜ ana sayfa">
+          <img src="img/logo-ktu-beyaz.svg" alt="Karadeniz Teknik Üniversitesi" width="127" height="60">
+        </a>
+        <p class="footer-hakkinda">İstanbul ve Ankara dışında kurulan ilk üniversite. 1955'ten beri Karadeniz'in bilim ve teknoloji merkezi.</p>
+      </div>
+
+      <div>
+        <h2>Kurumsal</h2>
+        <ul>
+          <li><a href="tarihce.html">Tarihçe</a></li>
+          <li><a href="index.html#sayilar">Sayılarla KTÜ</a></li>
+          <li><a href="index.html#fakulteler">Fakülteler</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h2>Hızlı Bağlantılar</h2>
+        <ul>
+          <li><a href="programlar.html">Programını Bul</a></li>
+          <li><a href="index.html#haberler">Haberler</a></li>
+          <li><a href="index.html#duyurular">Duyurular</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h2>İletişim</h2>
+        <address>
+          <p>Karadeniz Teknik Üniversitesi<br>Kanuni Yerleşkesi, 61080 Ortahisar / Trabzon</p>
+          <p>Telefon: <a href="tel:+904623773000">+90 462 377 30 00</a></p>
+          <p>Faks: +90 462 325 32 05</p>
+          <p>E-posta: <a href="mailto:kik@ktu.edu.tr">kik@ktu.edu.tr</a></p>
+        </address>
+      </div>
+    </div>
+
+    <div class="container footer-alt">
+      <p>© <span id="yil">2026</span> Karadeniz Teknik Üniversitesi</p>
+      <p>Bu site, Web Tasarımı dersi için hazırlanmış bir öğrenci projesidir; KTÜ'nün resmî sitesi değildir.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

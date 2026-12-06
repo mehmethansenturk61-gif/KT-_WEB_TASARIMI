@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Programını Bul | Karadeniz Teknik Üniversitesi</title>
+  <meta name="description" content="KTÜ lisans ve önlisans programlarını fakülteye ve türe göre arayın.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" href="img/amblem.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- ===== HEADER (tüm sayfalarda aynı) ===== -->
+  <header class="site-header" id="site-header">
+    <div class="container header-ic">
+      <a href="index.html" class="logo" aria-label="KTÜ ana sayfa">
+        <img src="img/logo-ktu-beyaz.svg" alt="Karadeniz Teknik Üniversitesi" width="102" height="48">
+      </a>
+
+      <button class="menu-buton" id="menu-buton" aria-label="Menüyü aç" aria-expanded="false" aria-controls="ana-menu">
+        <span></span>
+      </button>
+
+      <nav class="ana-menu" id="ana-menu" aria-label="Ana menü">
+        <ul>
+          <li class="acilir">
+            <button class="alt-tetik" aria-expanded="false">Kurumsal</button>
+            <ul class="alt-menu">
+              <li><a href="tarihce.html">Tarihçe</a></li>
+              <li><a href="index.html#sayilar">Sayılarla KTÜ</a></li>
+              <li><a href="index.html#fakulteler">Fakülteler ve birimler</a></li>
+            </ul>
+          </li>
+          <li class="acilir">
+            <button class="alt-tetik" aria-expanded="false">Akademik</button>
+            <ul class="alt-menu">
+              <li><a href="programlar.html" class="aktif" aria-current="page">Programını Bul</a></li>
+              <li><a href="index.html#fakulteler">Fakülteler</a></li>
+            </ul>
+          </li>
+          <li><a href="index.html#haberler">Haberler</a></li>
+          <li><a href="index.html#duyurular">Duyurular</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+          <li><a href="programlar.html" class="menu-cta">Aday Öğrenci</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Alt sayfa türü: ARAMA / FİLTRELEME -->
+    <section class="sayfa-hero sayfa-hero--programlar yay yay--sag">
+      <div class="container">
+        <nav aria-label="Sayfa konumu">
+          <ol class="kirinti">
+            <li><a href="index.html">Ana Sayfa</a></li>
+            <li><a href="programlar.html">Akademik</a></li>
+            <li aria-current="page">Programını Bul</li>
+          </ol>
+        </nav>
+        <h1>Programını Bul</h1>
+        <p>KTÜ'nün lisans ve önlisans programlarını ada, fakülteye ve türe göre filtrele.</p>
+      </div>
+    </section>
+
+    <section class="bolum bolum--krem">
+      <div class="container">
+        <!-- Filtre formu: JS her değişiklikte listeyi yeniden çizer -->
+        <form class="filtre-panel" id="filtre-form" role="search" aria-label="Program arama">
+          <div class="alan">
+            <label for="arama">Program adı</label>
+            <input type="search" id="arama" placeholder="Örneğin: Bilgisayar, Hemşirelik, İşletme" autocomplete="off">
+          </div>
+          <div class="alan">
+            <label for="fakulte">Fakülte / Yüksekokul</label>
+            <select id="fakulte">
+              <option value="">Tümü</option>
+            </select>
+          </div>
+          <div class="alan">
+            <label for="tur">Program türü</label>
+            <select id="tur">
+              <option value="">Tümü</option>
+              <option value="Lisans">Lisans</option>
+              <option value="Önlisans">Önlisans</option>
+            </select>
+          </div>
+        </form>
+
+        <div class="sonuc-bilgi">
+          <p aria-live="polite" id="sonuc-sayisi"><strong>0</strong> program listeleniyor</p>
+          <button type="button" class="temizle" id="temizle">Filtreleri temizle</button>
+        </div>
+
+        <ul class="program-grid" id="program-listesi"></ul>
+        <p class="sonuc-yok" id="sonuc-yok" hidden>Aramana uyan bir program bulunamadı. Farklı bir kelime dene ya da filtreleri temizle.</p>
+
+        <p class="bilgi-not">Bu liste KTÜ programlarından bir seçkidir. Kontenjan ve taban puan gibi güncel bilgiler için <a href="https://yokatlas.yok.gov.tr/" target="_blank" rel="noopener">YÖK Atlas</a> sayfasına bakabilirsin.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER (tüm sayfalarda aynı) ===== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="logo" aria-label="KTÜ ana sayfa">
+          <img src="img/logo-ktu-beyaz.svg" alt="Karadeniz Teknik Üniversitesi" width="127" height="60">
+        </a>
+        <p class="footer-hakkinda">İstanbul ve Ankara dışında kurulan ilk üniversite. 1955'ten beri Karadeniz'in bilim ve teknoloji merkezi.</p>
+      </div>
+
+      <div>
+        <h2>Kurumsal</h2>
+        <ul>
+          <li><a href="tarihce.html">Tarihçe</a></li>
+          <li><a href="index.html#sayilar">Sayılarla KTÜ</a></li>
+          <li><a href="index.html#fakulteler">Fakülteler</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h2>Hızlı Bağlantılar</h2>
+        <ul>
+          <li><a href="programlar.html">Programını Bul</a></li>
+          <li><a href="index.html#haberler">Haberler</a></li>
+          <li><a href="index.html#duyurular">Duyurular</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h2>İletişim</h2>
+        <address>
+          <p>Karadeniz Teknik Üniversitesi<br>Kanuni Yerleşkesi, 61080 Ortahisar / Trabzon</p>
+          <p>Telefon: <a href="tel:+904623773000">+90 462 377 30 00</a></p>
+          <p>Faks: +90 462 325 32 05</p>
+          <p>E-posta: <a href="mailto:kik@ktu.edu.tr">kik@ktu.edu.tr</a></p>
+        </address>
+      </div>
+    </div>
+
+    <div class="container footer-alt">
+      <p>© <span id="yil">2026</span> Karadeniz Teknik Üniversitesi</p>
+      <p>Bu site, Web Tasarımı dersi için hazırlanmış bir öğrenci projesidir; KTÜ'nün resmî sitesi değildir.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/programlar.js"></script>
+</body>
+</html>

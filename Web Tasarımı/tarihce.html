@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tarihçe | Karadeniz Teknik Üniversitesi</title>
+  <meta name="description" content="1955'ten bugüne Karadeniz Teknik Üniversitesi'nin tarihçesi.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" href="img/amblem.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- ===== HEADER (tüm sayfalarda aynı) ===== -->
+  <header class="site-header" id="site-header">
+    <div class="container header-ic">
+      <a href="index.html" class="logo" aria-label="KTÜ ana sayfa">
+        <img src="img/logo-ktu-beyaz.svg" alt="Karadeniz Teknik Üniversitesi" width="102" height="48">
+      </a>
+
+      <button class="menu-buton" id="menu-buton" aria-label="Menüyü aç" aria-expanded="false" aria-controls="ana-menu">
+        <span></span>
+      </button>
+
+      <nav class="ana-menu" id="ana-menu" aria-label="Ana menü">
+        <ul>
+          <li class="acilir">
+            <button class="alt-tetik" aria-expanded="false">Kurumsal</button>
+            <ul class="alt-menu">
+              <li><a href="tarihce.html" class="aktif" aria-current="page">Tarihçe</a></li>
+              <li><a href="index.html#sayilar">Sayılarla KTÜ</a></li>
+              <li><a href="index.html#fakulteler">Fakülteler ve birimler</a></li>
+            </ul>
+          </li>
+          <li class="acilir">
+            <button class="alt-tetik" aria-expanded="false">Akademik</button>
+            <ul class="alt-menu">
+              <li><a href="programlar.html">Programını Bul</a></li>
+              <li><a href="index.html#fakulteler">Fakülteler</a></li>
+            </ul>
+          </li>
+          <li><a href="index.html#haberler">Haberler</a></li>
+          <li><a href="index.html#duyurular">Duyurular</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+          <li><a href="programlar.html" class="menu-cta">Aday Öğrenci</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Alt sayfa türü: KURUMSAL TANITIM -->
+    <section class="sayfa-hero sayfa-hero--tarihce yay yay--sag">
+      <div class="container">
+        <nav aria-label="Sayfa konumu">
+          <ol class="kirinti">
+            <li><a href="index.html">Ana Sayfa</a></li>
+            <li><a href="tarihce.html">Kurumsal</a></li>
+            <li aria-current="page">Tarihçe</li>
+          </ol>
+        </nav>
+        <h1>Tarihçemiz</h1>
+        <p>1955'te bir kanunla başlayan yolculuk: İstanbul ve Ankara dışında kurulan ilk üniversitenin hikâyesi.</p>
+      </div>
+    </section>
+
+    <section class="bolum">
+      <div class="container giris-yerlesim">
+        <div class="belir">
+          <span class="etiket">Kuruluş</span>
+          <h2>Karadeniz'in ilk üniversitesi</h2>
+          <p class="buyuk-metin">Karadeniz Teknik Üniversitesi, 20 Mayıs 1955'te kabul edilen 6594 sayılı kanunla kuruldu ve İstanbul ile Ankara dışında kurulan ilk üniversite oldu.</p>
+          <p>Kuruluş kanunu, Trabzon Milletvekili Mustafa Reşit Tarakçıoğlu ve 28 arkadaşının teklifiyle TBMM'de kabul edildi. Eğitim-öğretime 1963'te başlayan üniversite, bugün 12 fakülte, 7 enstitü ve 8 meslek yüksekokuluyla Karadeniz'in bilim ve teknoloji merkezidir.</p>
+        </div>
+        <img src="img/kampus-genel.jpg" alt="KTÜ Kanuni Yerleşkesi'nin havadan görünümü" class="belir" loading="lazy">
+      </div>
+    </section>
+
+    <section class="bolum bolum--krem yay" aria-labelledby="zaman-baslik">
+      <div class="container">
+        <div class="bolum-baslik belir">
+          <div>
+            <span class="etiket">Zaman çizelgesi</span>
+            <h2 id="zaman-baslik">Yıllar içinde KTÜ</h2>
+          </div>
+        </div>
+
+        <ol class="zaman-cizelgesi">
+          <li class="olay belir">
+            <div class="olay__kart">
+              <span class="olay__yil">1955</span>
+              <h3>Kuruluş kanunu</h3>
+              <p>20 Mayıs 1955'te 6594 sayılı kanunla Karadeniz Teknik Üniversitesi kuruldu.</p>
+            </div>
+          </li>
+          <li class="olay belir">
+            <div class="olay__kart">
+              <span class="olay__yil">1963</span>
+              <h3>İlk fakülteler ve ilk ders</h3>
+              <p>336 sayılı kanunla Temel Bilimler, İnşaat-Mimarlık, Makine-Elektrik ve Orman fakülteleri kuruldu. Eğitim-öğretim 2 Aralık 1963'te bir ilkokul binasında başladı.</p>
+            </div>
+          </li>
+          <li class="olay belir">
+            <div class="olay__kart">
+              <span class="olay__yil">1966</span>
+              <h3>Kanuni Yerleşkesi</h3>
+              <p>Üniversite, bugün de kullanılan merkez kampüsüne, Kanuni Yerleşkesi'ne taşındı.</p>
+            </div>
+          </li>
+          <li class="olay belir">
+            <div class="olay__kart">
+              <span class="olay__yil">1973</span>
+              <h3>Tıp ve Yer Bilimleri</h3>
+              <p>1659 sayılı kanunla Yer Bilimleri ve Tıp fakültelerinin kadroları alındı.</p>
+            </div>
+          </li>
+          <li class="olay belir">
+            <div class="olay__kart">
+              <span class="olay__yil">1981</span>
+              <h3>Büyüme dönemi</h3>
+              <p>2547 sayılı Yükseköğretim Kanunu'nun ardından yeni fakülte ve bölümler açılarak üniversite büyümeye devam etti.</p>
+            </div>
+          </li>
+          <li class="olay belir">
+            <div class="olay__kart">
+              <span class="olay__yil">2021</span>
+              <h3>Araştırma üniversitesi</h3>
+              <p>13 Aralık 2021'de YÖK tarafından "Türkiye'nin Araştırma Üniversiteleri" arasına alındı.</p>
+            </div>
+          </li>
+          <li class="olay belir">
+            <div class="olay__kart">
+              <span class="olay__yil">2022</span>
+              <h3>Kurumsal akreditasyon</h3>
+              <p>23 Mayıs 2022'de YÖKAK kararıyla kurumsal akreditasyon belgesi alındı.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="bolum bolum--lacivert yay yay--sag" aria-labelledby="amblem-baslik">
+      <div class="container">
+        <div class="bolum-baslik belir">
+          <div>
+            <span class="etiket">Amblem</span>
+            <h2 id="amblem-baslik">Evren, bilim, insan</h2>
+            <p>KTÜ ambleminin taşıdığı üç kavram, üniversitenin bakış açısını özetler.</p>
+          </div>
+        </div>
+        <div class="deger-grid">
+          <article class="deger-kart belir">
+            <span class="deger-kart__harf">E</span>
+            <h3>Evren</h3>
+            <p>Doğayı ve çevreyi anlamaya yönelik merak; dağdan denize uzanan bir coğrafyada araştırma.</p>
+          </article>
+          <article class="deger-kart belir">
+            <span class="deger-kart__harf">B</span>
+            <h3>Bilim</h3>
+            <p>Bilginin üretilmesi ve paylaşılması; araştırma üniversitesi kimliğinin temeli.</p>
+          </article>
+          <article class="deger-kart belir">
+            <span class="deger-kart__harf">İ</span>
+            <h3>İnsan</h3>
+            <p>Bilimin topluma ve bölgeye hizmet etmesi; yetiştirilen mezunlar ve onların katkısı.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="bolum bolum--krem" aria-labelledby="bugun-baslik">
+      <div class="container">
+        <div class="bolum-baslik belir">
+          <div>
+            <span class="etiket">Bugün</span>
+            <h2 id="bugun-baslik">Bir bakışta KTÜ</h2>
+          </div>
+          <a href="index.html#sayilar" class="ok-link">Sayılarla KTÜ</a>
+        </div>
+        <div class="kilometre-grid">
+          <div class="kilometre belir">
+            <strong>12 fakülte</strong>
+            <p>Mühendislikten tıbba, deniz bilimlerinden sosyal bilimlere geniş bir akademik yelpaze.</p>
+          </div>
+          <div class="kilometre belir">
+            <strong>265 aktif program</strong>
+            <p>Önlisanstan doktoraya kadar farklı düzeylerde eğitim imkânı.</p>
+          </div>
+          <div class="kilometre belir">
+            <strong>267 bini aşkın mezun</strong>
+            <p>Türkiye'nin ve dünyanın dört bir yanında çalışan KTÜ mezunları.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER (tüm sayfalarda aynı) ===== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="logo" aria-label="KTÜ ana sayfa">
+          <img src="img/logo-ktu-beyaz.svg" alt="Karadeniz Teknik Üniversitesi" width="127" height="60">
+        </a>
+        <p class="footer-hakkinda">İstanbul ve Ankara dışında kurulan ilk üniversite. 1955'ten beri Karadeniz'in bilim ve teknoloji merkezi.</p>
+      </div>
+
+      <div>
+        <h2>Kurumsal</h2>
+        <ul>
+          <li><a href="tarihce.html">Tarihçe</a></li>
+          <li><a href="index.html#sayilar">Sayılarla KTÜ</a></li>
+          <li><a href="index.html#fakulteler">Fakülteler</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h2>Hızlı Bağlantılar</h2>
+        <ul>
+          <li><a href="programlar.html">Programını Bul</a></li>
+          <li><a href="index.html#haberler">Haberler</a></li>
+          <li><a href="index.html#duyurular">Duyurular</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h2>İletişim</h2>
+        <address>
+          <p>Karadeniz Teknik Üniversitesi<br>Kanuni Yerleşkesi, 61080 Ortahisar / Trabzon</p>
+          <p>Telefon: <a href="tel:+904623773000">+90 462 377 30 00</a></p>
+          <p>Faks: +90 462 325 32 05</p>
+          <p>E-posta: <a href="mailto:kik@ktu.edu.tr">kik@ktu.edu.tr</a></p>
+        </address>
+      </div>
+    </div>
+
+    <div class="container footer-alt">
+      <p>© <span id="yil">2026</span> Karadeniz Teknik Üniversitesi</p>
+      <p>Bu site, Web Tasarımı dersi için hazırlanmış bir öğrenci projesidir; KTÜ'nün resmî sitesi değildir.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

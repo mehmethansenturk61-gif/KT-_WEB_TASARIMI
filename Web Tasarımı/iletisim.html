@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>İletişim | Karadeniz Teknik Üniversitesi</title>
+  <meta name="description" content="Karadeniz Teknik Üniversitesi iletişim bilgileri, iletişim formu ve harita.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" href="img/amblem.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- ===== HEADER (tüm sayfalarda aynı) ===== -->
+  <header class="site-header" id="site-header">
+    <div class="container header-ic">
+      <a href="index.html" class="logo" aria-label="KTÜ ana sayfa">
+        <img src="img/logo-ktu-beyaz.svg" alt="Karadeniz Teknik Üniversitesi" width="102" height="48">
+      </a>
+
+      <button class="menu-buton" id="menu-buton" aria-label="Menüyü aç" aria-expanded="false" aria-controls="ana-menu">
+        <span></span>
+      </button>
+
+      <nav class="ana-menu" id="ana-menu" aria-label="Ana menü">
+        <ul>
+          <li class="acilir">
+            <button class="alt-tetik" aria-expanded="false">Kurumsal</button>
+            <ul class="alt-menu">
+              <li><a href="tarihce.html">Tarihçe</a></li>
+              <li><a href="index.html#sayilar">Sayılarla KTÜ</a></li>
+              <li><a href="index.html#fakulteler">Fakülteler ve birimler</a></li>
+            </ul>
+          </li>
+          <li class="acilir">
+            <button class="alt-tetik" aria-expanded="false">Akademik</button>
+            <ul class="alt-menu">
+              <li><a href="programlar.html">Programını Bul</a></li>
+              <li><a href="index.html#fakulteler">Fakülteler</a></li>
+            </ul>
+          </li>
+          <li><a href="index.html#haberler">Haberler</a></li>
+          <li><a href="index.html#duyurular">Duyurular</a></li>
+          <li><a href="iletisim.html" class="aktif" aria-current="page">İletişim</a></li>
+          <li><a href="programlar.html" class="menu-cta">Aday Öğrenci</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Alt sayfa türü: FORM (İletişim) -->
+    <section class="sayfa-hero sayfa-hero--iletisim yay yay--sag">
+      <div class="container">
+        <nav aria-label="Sayfa konumu">
+          <ol class="kirinti">
+            <li><a href="index.html">Ana Sayfa</a></li>
+            <li aria-current="page">İletişim</li>
+          </ol>
+        </nav>
+        <h1>İletişim</h1>
+        <p>Soruların, önerilerin ve talepler için bize ulaş.</p>
+      </div>
+    </section>
+
+    <section class="bolum bolum--krem yay">
+      <div class="container iletisim-yerlesim">
+        <div class="iletisim-kartlar">
+          <div class="iletisim-kart belir">
+            <h3>Adres</h3>
+            <p>Karadeniz Teknik Üniversitesi<br>Kanuni Yerleşkesi, 61080 Ortahisar / Trabzon</p>
+          </div>
+          <div class="iletisim-kart belir">
+            <h3>Telefon</h3>
+            <p><a href="tel:+904623773000">+90 462 377 30 00</a></p>
+          </div>
+          <div class="iletisim-kart belir">
+            <h3>Faks</h3>
+            <p>+90 462 325 32 05</p>
+          </div>
+          <div class="iletisim-kart belir">
+            <h3>E-posta</h3>
+            <p><a href="mailto:kik@ktu.edu.tr">kik@ktu.edu.tr</a></p>
+          </div>
+        </div>
+
+        <div class="form-kutu belir">
+          <h2>Bize yazın</h2>
+          <p>Formu doldurun, mesajınız ilgili birime iletilsin.</p>
+
+          <!-- novalidate: tarayıcının kendi uyarıları yerine js/iletisim.js kontrol eder -->
+          <form id="iletisim-form" novalidate>
+            <div class="form-satir">
+              <div class="alan">
+                <label for="ad">Ad Soyad</label>
+                <input type="text" id="ad" name="ad" autocomplete="name">
+                <span class="hata" id="ad-hata"></span>
+              </div>
+              <div class="alan">
+                <label for="eposta">E-posta</label>
+                <input type="email" id="eposta" name="eposta" autocomplete="email">
+                <span class="hata" id="eposta-hata"></span>
+              </div>
+            </div>
+
+            <div class="form-satir">
+              <div class="alan">
+                <label for="telefon">Telefon (isteğe bağlı)</label>
+                <input type="tel" id="telefon" name="telefon" autocomplete="tel">
+                <span class="hata" id="telefon-hata"></span>
+              </div>
+              <div class="alan">
+                <label for="konu">Konu</label>
+                <select id="konu" name="konu">
+                  <option value="">Seçiniz</option>
+                  <option>Aday öğrenci</option>
+                  <option>Öğrenci işleri</option>
+                  <option>Akademik birimler</option>
+                  <option>Basın ve halkla ilişkiler</option>
+                  <option>Diğer</option>
+                </select>
+                <span class="hata" id="konu-hata"></span>
+              </div>
+            </div>
+
+            <div class="alan">
+              <label for="mesaj">Mesajınız</label>
+              <textarea id="mesaj" name="mesaj"></textarea>
+              <span class="hata" id="mesaj-hata"></span>
+            </div>
+
+            <div class="alan">
+              <label class="onay">
+                <input type="checkbox" id="kvkk" name="kvkk">
+                <span>Kişisel verilerimin bu başvuru kapsamında işlenmesini kabul ediyorum.</span>
+              </label>
+              <span class="hata" id="kvkk-hata"></span>
+            </div>
+
+            <button type="submit" class="btn btn--lacivert">Mesajı gönder</button>
+            <p class="form-basari" id="form-basari" role="status" hidden>Teşekkürler, mesajınız alındı. (Bu bir ders projesidir; form gerçek bir sunucuya gönderilmez.)</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="bolum" aria-labelledby="harita-baslik">
+      <div class="container">
+        <div class="bolum-baslik belir">
+          <div>
+            <span class="etiket">Ulaşım</span>
+            <h2 id="harita-baslik">Kanuni Yerleşkesi</h2>
+          </div>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=Karadeniz+Teknik+%C3%9Cniversitesi+Trabzon" class="ok-link" target="_blank" rel="noopener">Haritada aç</a>
+        </div>
+        <iframe class="harita" title="KTÜ Kanuni Yerleşkesi haritası" loading="lazy"
+          src="https://maps.google.com/maps?q=Karadeniz+Teknik+%C3%9Cniversitesi+Trabzon&amp;z=15&amp;output=embed"></iframe>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER (tüm sayfalarda aynı) ===== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="logo" aria-label="KTÜ ana sayfa">
+          <img src="img/logo-ktu-beyaz.svg" alt="Karadeniz Teknik Üniversitesi" width="127" height="60">
+        </a>
+        <p class="footer-hakkinda">İstanbul ve Ankara dışında kurulan ilk üniversite. 1955'ten beri Karadeniz'in bilim ve teknoloji merkezi.</p>
+      </div>
+
+      <div>
+        <h2>Kurumsal</h2>
+        <ul>
+          <li><a href="tarihce.html">Tarihçe</a></li>
+          <li><a href="index.html#sayilar">Sayılarla KTÜ</a></li>
+          <li><a href="index.html#fakulteler">Fakülteler</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h2>Hızlı Bağlantılar</h2>
+        <ul>
+          <li><a href="programlar.html">Programını Bul</a></li>
+          <li><a href="index.html#haberler">Haberler</a></li>
+          <li><a href="index.html#duyurular">Duyurular</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h2>İletişim</h2>
+        <address>
+          <p>Karadeniz Teknik Üniversitesi<br>Kanuni Yerleşkesi, 61080 Ortahisar / Trabzon</p>
+          <p>Telefon: <a href="tel:+904623773000">+90 462 377 30 00</a></p>
+          <p>Faks: +90 462 325 32 05</p>
+          <p>E-posta: <a href="mailto:kik@ktu.edu.tr">kik@ktu.edu.tr</a></p>
+        </address>
+      </div>
+    </div>
+
+    <div class="container footer-alt">
+      <p>© <span id="yil">2026</span> Karadeniz Teknik Üniversitesi</p>
+      <p>Bu site, Web Tasarımı dersi için hazırlanmış bir öğrenci projesidir; KTÜ'nün resmî sitesi değildir.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/iletisim.js"></script>
+</body>
+</html>
